@@ -1,0 +1,57 @@
+
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Image Gallery</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <h1>My Image Gallery</h1>
+
+    <!-- Category Filters -->
+    <div class="filters">
+        <button onclick="filterImages('all')">All</button>
+        <button onclick="filterImages('nature')">Nature</button>
+        <button onclick="filterImages('animals')">Animals</button>
+        <button onclick="filterImages('city')">City</button>
+    </div>
+
+    <!-- Image Gallery -->
+    <div class="gallery" id="gallery">
+          <img src="C:\Users\ilama\Downloads\images.jpg" 
+           data-category="nature" onclick="openLightbox(0)">
+
+          <img src="C:\Users\ilama\Downloads\nature-background-high-resolution-wallpaper-for-a-serene-and-stunning-view-photo.jpg" 
+           data-category="nature" onclick="openLightbox(1)">
+
+          <img src="C:\Users\ilama\Downloads\AdobeStock_175375173_422894_reduced.jpg" 
+           data-category="animals" onclick="openLightbox(2)">
+
+          <img src="C:\Users\ilama\Downloads\peacock.jpeg" 
+           data-category="animals" onclick="openLightbox(3)">
+
+          <img src="C:\Users\ilama\Downloads\japan-2014616_640.jpg"
+           data-category="city" onclick="openLightbox(4)">
+
+          <img src="C:\Users\ilama\Downloads\pngtree-city-night-view-png-image_2213486.jpg" 
+           data-category="city" onclick="openLightbox(5)">
+    </div>
+
+    <!-- Lightbox -->
+    <div id="lightbox" class="lightbox">
+
+        <span class="close" onclick="closeLightbox()">&times;</span>
+
+        <button class="prev" onclick="changeImage(-1)">&#10094;</button>
+
+        <img id="lightboxImage">
+
+        <button class="next" onclick="changeImage(1)">&#10095;</button>
+
+    </div>
+
+    <script src="script.js"></script>
+
+</body>
+</html>
